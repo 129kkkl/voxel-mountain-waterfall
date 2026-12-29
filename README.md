@@ -9,8 +9,9 @@
 
 ## 安装与启动
 
+在项目根目录打开终端，执行以下命令。
+
 ```powershell
-cd E:\Aclaw文件\voxel-mountain-waterfall
 npm install
 npm run dev
 ```
